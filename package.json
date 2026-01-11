@@ -21,7 +21,7 @@
     "mongodb": "^6.12.0",
     "mongoose": "^8.8.4",
     "motion": "^12.0.11",
-    "next": "15.1.0",
+    "next": "15.1.11",
     "next-auth": "^4.24.11",
     "next-cloudinary": "^6.16.0",
     "react": "^19.0.0",
